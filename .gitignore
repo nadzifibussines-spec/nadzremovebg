@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+
+# Output images
+output/
+
+# Node
+node_modules/
+package-lock.json
+
+# Android build
+android/.gradle
+android/build
+android/app/build
+
+# iOS build
+ios/Pods
+ios/build
+
+# Mac
+.DS_Store

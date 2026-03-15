@@ -1,0 +1,9 @@
+{
+  "appId": "com.nadz.removebg",
+  "appName": "nadzremovebg",
+  "webDir": "static",
+  "server": {
+    "url": "https://nadzremovebg.onrender.com",
+    "cleartext": true
+  }
+}

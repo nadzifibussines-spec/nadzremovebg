@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>nadzremovebg</title>
+
+<link rel="stylesheet" href="/static/style.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<div class="logo">
+<h1>✨ nadzremovebg</h1>
+<p>AI Background Remover</p>
+</div>
+
+<div class="glass-card">
+
+<div id="drop-area">
+
+<div class="upload-icon">📤</div>
+
+<p>Tap or Drop Image</p>
+
+<input type="file" id="upload">
+
+</div>
+
+<button onclick="removeBg()" id="removeBtn">
+Remove Background
+</button>
+
+<div class="progress-bar">
+<div class="progress"></div>
+</div>
+
+</div>
+
+<div class="preview">
+
+<div class="image-box">
+<span>Original</span>
+<img id="before">
+</div>
+
+<div class="image-box">
+<span>Result</span>
+<img id="result">
+</div>
+
+</div>
+
+<a id="download" class="download" download="result.png">
+Download PNG
+</a>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
